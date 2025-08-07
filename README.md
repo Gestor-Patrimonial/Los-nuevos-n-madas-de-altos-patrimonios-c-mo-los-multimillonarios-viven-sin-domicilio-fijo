@@ -1,1 +1,4 @@
-# Los-nuevos-n-madas-de-altos-patrimonios-c-mo-los-multimillonarios-viven-sin-domicilio-fijo
+# Los-nuevos-nómadas-de-altos-patrimonios-cómo-los-multimillonarios-viven-sin-domicilio-fijo
+El escenario de inversiones cambió con la digitalización y la movilidad es uno de los aspectos más resonantes. 
+La movilidad es una de las nuevas dinámicas de trabajo que trajo consigo la digitalización. De esta forma, nació el nomadismo digital, cuestión que se popularizó entre las personas de altos patrimonios, llamados los ultra high-net-worth individuals (UHNWI), con una dinámica de elite. 
+La nueva élite multimillonaria adoptó un estilo de vida transnacional, utilizando estrategias sofisticadas de planificación patrimonial, optimización fiscal y movilidad internacional. En este sentido, el especialista Fernando Boudourian  remarca la importancia de tener una comprensión sobre las necesidades de cada cliente, antes de definir una estrategia de inversión.
